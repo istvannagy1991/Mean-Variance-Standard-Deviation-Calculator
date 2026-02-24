@@ -2,7 +2,7 @@
 import numpy as np
 
 def calculate(numbers:list):
-    #kiirja mátrix sorainak oszlopainak elemeinek átlagát,szórását stb
+    #get number list, add mean, var, std etc
     
     if len(numbers)!=9:
         raise ValueError("List must contain nine numbers.")
